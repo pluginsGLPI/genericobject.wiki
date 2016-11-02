@@ -1,3 +1,1 @@
-Welcome to the genericobject wiki!
-
-[0.85-2.x-manual](https://github.com/TECLIB/genericobject/wiki/0.85-2.x-manual)
+Documentation for genericobject plugin is now available from: http://glpi-plugins.rtfd.io/
