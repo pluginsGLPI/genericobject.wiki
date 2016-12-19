@@ -1,1 +1,1 @@
-Documentation for genericobject plugin is now available from: http://glpi-plugins.rtfd.io/
+Documentation for genericobject plugin is now available from: http://glpi-plugins.readthedocs.io/en/latest/genericobject/index.html
